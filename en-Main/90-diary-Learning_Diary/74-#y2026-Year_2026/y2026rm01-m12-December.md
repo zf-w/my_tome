@@ -3,6 +3,52 @@ description: "Dec. 2026."
 tab_title: "Dec. 2026 - Diary - Zhifeng"
 ---
 
+# Dec. 6th, Sunday, Cloudy
+
+## Fortune Cookies
+
+- "You will soon embark on a lucrative business venture."
+- "In due time, you will be financially comfortable."
+- "Kindness leads to happiness."
+- "Someone is speaking well of you."
+- "Your career plans look bright."
+- "Meet your partner half way."
+- "You have a kind and generous heart."
+- "Reward yourself with a much-deserved gift."
+- "Take risks - the payoff will be grand."
+- "A new outlook will mean sunny skies ahead."
+- "Your confidence will lead you to success."
+- "You have the makings of a leader - take charge."
+- "An important business venture may soon develop."
+- "The excitement of new romance will lift your spirits."
+- "Your sense of humor is appreciated in all situations."
+- "Your genuine talents will lead you to success."
+- "Set your sights high."
+- "Your passionate heart will meet a matching flame today."
+- "Travel often to see the world."
+- "Share your many talents with your community."
+- "A wink and a smile will brighten someone's day."
+- "You will be given new confidence by an old mentor."
+- "Your familiar smile will help a troubled family member."
+- "Your life will be peaceful and fulfilling."
+- "Reward yourself with a much-deserved gift."
+- "You will be awarded a great honor."
+- "Do not be impulsive where money is concerned."
+- "Your magnetic personality will draw people to you."
+- "Worrying less will brighten your outlook."
+- "Your happiness is intertwined with your outlook on life."
+- "Make lasting memories."
+- "You have a knack for making friends wherever you go."
+- "Your silent kindness will be repaid loudly by others."
+- "A thrilling time is in your immediate future."
+- "You have got a way of standing out in a crowd."
+- "Open your heart."
+- "The strength of your character will come in handy this week."
+- "Share your witty humor with others."
+- "A friend's advice is invaluable."
+- "Don't let others define your success."
+- "You will touch the hearts of many."
+
 # Dec. 4th, Friday, Rainy
 
 ## Three Metaphors
