@@ -3,6 +3,37 @@ description: "Dec. 2026."
 tab_title: "Dec. 2026 - Diary - Zhifeng"
 ---
 
+# Dec. 19th, Saturday, Cloudy
+
+Keeping the momentum up is important for writing daily notes.
+
+## Thoughts on _Normal People_
+
+- I think it's quite interesting to see Marianne and Connell use the word "obviously" when it's actually not that obvious for both of them. 
+- While it might appear Marianne doesn't care about how other people think of her, she might actually care about people's opinions in some way.
+- Marianne and Connell both don't have a father present in their lives.
+
+## Observed Breakfast Bowl Making
+
+The temperature of the flattop grill might be an important factor for making good scrambled eggs.
+
+## Fortune Cookies
+
+- "Nothing in life is to be feared; it is only to be understood." - Marie Curie. Full quote: "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less." - Marie Curie (Maria Salomea Sklodowska)
+- "What worries you, masters you." - John Locke
+
+# Dec. 17th, Thursday, Cloudy
+
+I spent most of the time working on cleaning my room and the main common area. I washed away some peanut butter. I cleaned the dishwasher a few days ago, so hopefully that might make the pipes relatively more "unclogged" (not clogged before) and smoother. I'm aware that it might not be the most pipe-safe way, but I guess it might be the most respectful way.
+
+I explored ways to open up some nonrecyclable plastic bubble bags. I feel like cutting them open like a book and then slicing them in half from the long edge might be the most decent way of making sure there is nothing left behind.
+
+## Watched _Normal People_
+
+I finished watching _Normal People_ (2020). I doubt whether it's necessary to include so many nude scenes. In fact, I heard about the series because it was famous for hiring professional intimacy coordinators. Still, I wonder if the story really needed that many. I kind of get the point of how their different yet similar loneliness and worldviews have connected Marianne and Connell together and the intimate scenes tell the audience that they truly belong to each other, but I feel the more important part might be their discussion and exchange of views on certain topics. At least, these could have been portrayed more. Thinking back, I only remembered the first intimate scene about using a condom, a middle one about Connell being respectful to Marianne and waiting for her to get sober and give informed consent, and the close to final one about choosing not to be "abusive" or use disrespectful language.
+
+An important theme that I noticed is the "credit-assigning" problem, a concept from the field of Reinforcement Learning. Disagreeing about one thing doesn't necessarily mean disagreeing on every aspect of a person. Such a line can be blurry within online discussions. 
+
 # Dec. 8th, Tuesday, Sunny
 
 I'm grateful there is a dishwasher in my apartment. Listening to its humming makes me feel like there is indeed small but existing progress towards some goal, endpoint, and destination.
