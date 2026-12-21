@@ -3,6 +3,20 @@ description: "Dec. 2026."
 tab_title: "Dec. 2026 - Diary - Zhifeng"
 ---
 
+# Dec. 20th, Sunday, Cloudy
+
+## Diligently Wiping and Cleansing
+
+Cleaning shares some key concepts with computational thinking, such as breaking a monolithic goal into smaller sub-tasks and sequencing them with a topological sort mindset. I worked on cleaning my room and the common area of my apartment over the past few days. Similar to how an algorithm should be able to complete itself by reducing the problem size bit-by-bit, I hope my cleaning can keep up with the mess I created each day.
+
+Four eggs were a few days past their expiration date. I apologize for my poor food management. I took the chance to try to make some scrambled eggs with them. I forgot to add the milk for the first time, and wasn't quick enough in folding the eggs while they were still liquid. The eggs turned out to be not fluffy enough but still okay. I'm grateful they were still edible and tasted fairly good.
+
+## Watched _Shang-Chi_ and _Doctor Strange 2_
+
+Watching those films while cleaning turned out to be a good idea. The two films were okay to me. 
+
+I liked how _Shang-Chi_ portrayed the eastern dragon and how it differed from the winged western dragon, but I sensed there is some level of western stereotypical appropriation and "gazing". For example, portraying "Ta Lo" as a small village with unrealistic architecture in a bamboo forest where all of its people use arrows and sticks felt like an exoticized Orientalism built to please western audiences holding stereotypical points of view. Also, I felt like the martial arts choreography are quite similar to the ones in _Kung Fu Panda 2_.
+
 # Dec. 19th, Saturday, Cloudy
 
 Keeping the momentum up is important for writing daily notes.
