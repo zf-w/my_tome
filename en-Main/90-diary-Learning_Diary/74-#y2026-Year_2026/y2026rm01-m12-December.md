@@ -3,6 +3,18 @@ description: "Dec. 2026."
 tab_title: "Dec. 2026 - Diary - Zhifeng"
 ---
 
+# Dec. 25th, Friday, Sunny
+
+## Diligentlly Wiping and Cleansing
+
+I’ve been spending my time on housework lately. Today, I managed to:
+
+- Steam spinach with the ChefIQ cooker.
+- Try to clean ChefIQ cooker inner pot and steam rack with the top rack of my dishwasher.
+- Clean my roommates' expired yogurts.
+- Clean my roomtates' used tissues left on the counter.
+- Check container boxes' recyclabilities. I noticed that some packages look like they are made of paper, but are actually made of non-recyclable plastics.
+
 # Dec. 20th, Sunday, Cloudy
 
 ## Diligently Wiping and Cleansing
